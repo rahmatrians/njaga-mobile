@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "njaga",
+    "name": "Njaga - Account Manager",
     "slug": "njaga",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1a1a2e"
     },
     "ios": {
       "supportsTablet": true
@@ -25,6 +25,13 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "fonts": [
+      "./assets/fonts/Poppins-Regular.ttf",
+      "./assets/fonts/Poppins-Medium.ttf",
+      "./assets/fonts/Poppins-Bold.ttf",
+      "./assets/fonts/Poppins-Light.ttf",
+      "./assets/fonts/Poppins-SemiBold.ttf"
+    ]
   }
 }
